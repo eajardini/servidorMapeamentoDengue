@@ -1,0 +1,15 @@
+Sem usar arquivo requeriments: Dentro do diretório tests fazer:
+1 - python3.9 -m venv venv <br/>
+2 - source venv/bin/activate <br/>
+3 - Instalar: pip3.9 install requests pytest psycopg2 <br/>
+4 - Fazer o arquivo de teste <br/>
+5- Testar com pytest testNomeModulo.py -s <br/>
+
+Usando arquivo requeriments: Dentro do diretório tests fazer:
+1 - python3.9 -m venv venvNomeAPP <br/>
+2 - source venvNomeAPP/bin/activate 
+3 - copiar para dentro do diretório o arquivo requirements.txt <br/>
+4 - pip3.9 install -r requirements.txt <br/>
+5 - Copiar um arquivo de teste.py e adaptá-lo para a necessidade <br/>
+6- Testar com pytest testNomeModulo.py -s <br/>
+

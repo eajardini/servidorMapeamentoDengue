@@ -1,0 +1,8 @@
+bin/
+dist/
+*.bin
+*.binn
+TODO*.*
+venv/
+venv*/
+__pycache__/
